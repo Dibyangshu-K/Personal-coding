@@ -1,0 +1,35 @@
+import turtle
+
+print("Hello! Welcome to Shape Generator")
+
+# Ask user for shape
+user_shape = input("Pick a shape: polygon or square: ").lower()  # lowercase for easier comparison
+
+# Set up turtle screen
+screen = turtle.Screen()
+screen.bgcolor("orange")
+screen.setup(300, 400)
+
+# Create the turtle
+pen = turtle.Turtle()
+
+# Draw based on user input
+if user_shape == "polygon":
+    num_sides = 6      # example polygon with 6 sides
+    side_length = 70
+    angle = 360 / num_sides
+    for _ in range(num_sides):
+        pen.forward(side_length)
+        pen.right(angle)
+elif user_shape == "square":
+    num_sides = 4
+    side_length = 70
+    angle = 360 / num_sides
+    for _ in range(num_sides):
+        pen.forward(side_length)
+        pen.right(angle)
+else:
+    print("Invalid shape!")
+
+print("Your shape is finished!")
+turtle.done()

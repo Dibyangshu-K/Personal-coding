@@ -1,0 +1,14 @@
+import turtle   #importing library
+turtle.Screen().bgcolor("orange")
+turtle.Screen().setup(300,400)
+polygon = turtle.Turtle()  #defined variable
+
+num_side =4 #variable
+side_lenght = 70
+angle = 360.0 / num_side
+#iterate loop for total number of side
+for i in range(num_side):
+  polygon.forward(side_lenght)
+  polygon.right(angle)
+
+turtle.done()

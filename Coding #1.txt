@@ -1,0 +1,29 @@
+import turtle 
+print("Hello Welcome to Shape Generator")
+user = input("Pick a shape, polygon or square") 
+if input == polygon:
+   turtle.Screen().bgcolor("orange")
+   turtle.Screen().setup(300,400)
+   polygon = turtle.Turtle()  #defined variable
+   num_side = 6 #variable
+   side_lenght = 70
+   angle = 360.0 / num_side
+   for i in range(num_side):
+    polygon.forward(side_lenght)
+    polygon.right(angle)
+    turtle.done()
+if input == square:
+  turtle.Screen().bgcolor("orange")
+  turtle.Screen().setup(300,400)
+  polygon = turtle.Turtle()  #defined variable
+  num_side = 4 #variable
+  side_lenght = 70
+  angle = 360.0 / num_side
+  for i in range(num_side):
+    polygon.forward(side_lenght)
+    polygon.right(angle)
+    turtle.done()
+  
+
+print("Your Shape is Finished")
+
