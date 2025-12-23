@@ -1,0 +1,11 @@
+def shutdown():
+    user_input = input("Do you want to proceed to shutdown? (yes/no): ").lower()
+    
+    if user_input == "yes":
+        print("Initiating shutdown")
+    elif user_input == "no":
+        print("Stopping shutdown")
+    else:
+        print("Error: Invalid input")
+        
+shutdown()
