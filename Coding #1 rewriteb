@@ -3,7 +3,7 @@ import turtle
 print("Hello! Welcome to Shape Generator")
 
 # Ask user for shape
-user_shape = input("Pick a shape: polygon or square: ").lower()  # lowercase for easier comparison
+user_shape = input("Pick a shape: polygon or Square: ") 
 
 # Set up turtle screen
 screen = turtle.Screen()
@@ -21,7 +21,7 @@ if user_shape == "polygon":
     for _ in range(num_sides):
         pen.forward(side_length)
         pen.right(angle)
-elif user_shape == "square":
+elif user_shape == "Square":
     num_sides = 4
     side_length = 70
     angle = 360 / num_sides

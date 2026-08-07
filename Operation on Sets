@@ -1,0 +1,19 @@
+# sets of mixed datatypes
+my_sets = {1.0, "Hello", (1, 2, 3)}
+print(my_sets)
+
+# sets cannot have dublicates
+my_sets = {1, 2, 3, 4, 3, 2}
+print(my_sets)
+
+# we can make sets from a list
+my_sets = set([1, 2, 3, 2])
+print(my_sets, "\n")
+
+# remove a number from the set
+num_set = set([1, 2, 3, 4, 5])
+print("Original set:")
+print(num_set)
+num_set.pop[3]
+print("After removing the first element from the said set:")
+print(num_set)
